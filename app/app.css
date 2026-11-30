@@ -1,0 +1,4 @@
+/* Site stylesheet = the prototype's theme (kept in sync by Magic Patterns) … */
+@import '../src/dzacH3XeQXWsA2TZCDyjPj.prototype/index.css';
+/* … plus telling Tailwind to scan the components, since the build root is app/. */
+@source '../src';
